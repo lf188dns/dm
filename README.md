@@ -1,0 +1,2 @@
+# dm
+static danmaku xml
